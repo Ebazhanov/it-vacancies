@@ -34,6 +34,9 @@ channels or editing descriptions via pull request or comments on the issue.
 - [@python_jobs](https://t.me/python_jobs) — 💻 Python: вакансии и аналитика
 - [@devops_jobs](https://t.me/devops_jobs) — 💻 DevOps: работа и аналитика
 - [@rabotadlaqa](https://t.me/rabotadlaqa) — 🧪 Ещё один канал с вакансиями для QA
+- [@young_june](https://t.me/young_june) — 🎓 Вакансии для джунов и стажировки в IT (сайт: youngjunior.ru)
+- [@young_intern](https://t.me/young_intern) — 🎓 Стажировки в IT для студентов
+- [@jun_qa](https://t.me/jun_qa) — 🧪 QA junior: вакансии и стажировки
 
 ---
 
